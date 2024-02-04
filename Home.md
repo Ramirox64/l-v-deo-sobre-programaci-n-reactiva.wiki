@@ -54,7 +54,8 @@ La comunicación entre componentes en un sistema reactivo se realiza mediante me
 
 # Patrón Observador
 Es un patrón de diseño de software que define una relación de uno a muchos objetos  muchos entre objetos, de modo que cuando un objeto cambia su estado, todos los objetos dependientes son notificados y actualizados automáticamente. Este patrón es útil para implementar la distribución de eventos y la propagación de cambios en un sistema.
-El patón observador se compone de las siguientes claves:
+El patrón observador se compone de las siguientes claves:
+
 Sujeto: Es el objeto que es observado. Mantiene una lista de sus observadores y proporciona métodos para agregar, eliminar y notificar a los observadores cuando su estado cambia.
 
 Observador: Define una interfaz que los observadores deben implementar. Esta interfaz generalmente incluye un método de actualización que se llama cuando el sujeto cambia de estado. Los observadores registrados con el sujeto implementan esta interfaz.
