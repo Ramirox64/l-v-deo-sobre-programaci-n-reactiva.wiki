@@ -78,8 +78,11 @@ En programación reactiva son funciones o métodos que se aplican a secuencias d
 Algunos operadores utilizados en programación reactiva son:
 
 **map**: Transforma cada elemento de un flujo aplicando una función.
+
 **filter**: Filtra los elementos de un flujo según una condición dada.
+
 **zip**: Combina elementos de varios flujos en tuplas.
+
 **flatMap**: Transforma cada elemento de un flujo en otro flujo y aplana los resultados.
 
 
